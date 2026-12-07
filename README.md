@@ -12,7 +12,7 @@ Tide Ledger — a four-line game pitch for make.fun's "The Hundred-Play Pitch Ja
 python3 main.py
 ```
 
-This writes the pitch (613 characters, 4 lines) to `/output/entry.txt`. Deterministic: standard library only, no network, no randomness, no clock.
+This writes the pitch (651 characters, 4 lines) to `/output/entry.txt`. Deterministic: standard library only, no network, no randomness, no clock.
 
 ---
 
