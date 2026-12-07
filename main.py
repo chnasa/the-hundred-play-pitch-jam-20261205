@@ -1,14 +1,14 @@
 """The Hundred-Play Pitch Jam -- entry for make.fun bounty
 u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.
 
-Writes one four-line game pitch (v01 "Tide Ledger", 650 characters)
+Writes one four-line game pitch (v01 "Tide Ledger", 651 characters)
 to /output/entry.txt.
 Deterministic: stdlib only, no clock, no randomness, no network.
 """
 
 import os
 
-PITCH = 'Tide Ledger\nYou are the lighthouse keeper whose ledger decides which ships reach shore, and one wrong stamp can sink the boat you meant to save.\nIn the first 30 seconds you choose which of three freighters gets the safe channel, stamp the other two toward the rocks, and ring the fog bell twice to guide the saved one through the fog, while the harbourmaster shouts tide times you already know are wrong.\nEvery run shuffles 40 tide tables, 12 fog patterns and 9 harbour captains who lie about their cargo and a lamp that dims as you condemn ships, so the coast you saved yesterday floods tonight and the ledger keeps the names of every ship you sank.'
+PITCH = 'Tide Ledger\nYou are the lighthouse keeper whose ledger decides which ships reach shore, and every stamp chooses one boat to save and two to sink.\nIn the first 30 seconds you choose which of three freighters gets the safe channel, stamp the other two toward the rocks, and ring the fog bell twice to guide the saved one through the fog, while the harbourmaster shouts tide times you already know are wrong.\nEvery run shuffles 40 tide tables, 12 fog patterns and 9 harbour captains who lie about their cargo and a lamp that dims as you condemn ships, so the coast you saved yesterday floods tonight and the ledger keeps the names of every ship you sank.'
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = "/output/entry.txt"
