@@ -1,7 +1,7 @@
 """The Hundred-Play Pitch Jam -- entry for make.fun bounty
 u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.
 
-Writes one four-line game pitch (v01 "Tide Ledger", 650 characters)
+Writes one four-line game pitch (v01 "Tide Ledger", 647 characters)
 to /output/entry.txt.
 Deterministic: stdlib only, no clock, no randomness, no network.
 """
